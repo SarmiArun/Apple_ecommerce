@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "MacBook Air M2",
+    "price": 99990,
+    "category": "Mac",
+    "rating": 4.8,
+    "inStock": true,
+    "image": "/images/macbook.jpg",
+    "description": "13-inch MacBook Air with M2 chip, Liquid Retina display, 18-hour battery life. Ultra-slim and portable design, fast SSD storage, MagSafe charging for convenience."
+  },
+  {
+    "id": 2,
+    "name": "Mac Mini M2",
+    "price": 59990,
+    "category": "Mac",
+    "rating": 4.7,
+    "inStock": true,
+    "image": "/images/macmini.jpg",
+    "description": "Compact desktop powered by Apple M2 chip with Thunderbolt ports. Ideal for small workspaces, supports dual displays, features efficient cooling and quiet operation."
+  },
+  {
+    "id": 3,
+    "name": "iPhone 15 Pro",
+    "price": 134900,
+    "category": "iPhone",
+    "rating": 4.9,
+    "inStock": true,
+    "image": "/images/iphone.jpg",
+    "description": "Titanium build, A17 Pro chip, 120Hz ProMotion display. Optimized low-light camera, cinematic video, extended battery life, and advanced Face ID security."
+  },
+  {
+    "id": 4,
+    "name": "iPad Pro 12.9 M2",
+    "price": 112900,
+    "category": "iPad",
+    "rating": 4.9,
+    "inStock": true,
+    "image": "/images/ipad_12.9.jpg",
+    "description": "ProMotion XDR display, M2 chip, ideal for professional workflows. Pencil hover, multitasking modes, five studio-quality mics, Thunderbolt port for high-speed connectivity."
+  },
+  {
+    "id": 5,
+    "name": "iPad 10th Gen",
+    "price": 44900,
+    "category": "iPad",
+    "rating": 4.5,
+    "inStock": true,
+    "image": "/images/ipad_10.jpg",
+    "description": "Large 10.9-inch display, A14 chip, perfect for students. True Tone display, supports Apple Pencil and Smart Keyboard, durable for classroom and home use."
+  },
+  {
+    "id": 6,
+    "name": "iPad Mini",
+    "price": 49900,
+    "category": "iPad",
+    "rating": 4.6,
+    "inStock": false,
+    "image": "/images/ipad_mini.jpg",
+    "description": "Portable iPad with A15 chip and USB-C port. Pocket-friendly size, WiFi 6 support, split-screen multitasking capability."
+  },
+  {
+    "id": 7,
+    "name": "Apple Watch Series 9",
+    "price": 41900,
+    "category": "Watch",
+    "rating": 4.8,
+    "inStock": true,
+    "image": "/images/watch9.jpg",
+    "description": "Advanced health tracking, S9 chip, double-tap gesture. Sleep and blood oxygen monitoring, crash detection, emergency SOS, ultra-bright sunlight-readable display."
+  },
+  {
+    "id": 8,
+    "name": "Apple Watch SE",
+    "price": 29900,
+    "category": "Watch",
+    "rating": 4.5,
+    "inStock": true,
+    "image": "/images/watch.jpg",
+    "description": "Affordable smartwatch with essential fitness and safety features. Fall detection, Family Setup for kids/elderly, water-resistant for swimming."
+  },
+  {
+    "id": 9,
+    "name": "AirPods Pro 2",
+    "price": 24900,
+    "category": "Accessories",
+    "rating": 4.9,
+    "inStock": true,
+    "image": "/images/airpod2.jpg",
+    "description": "Active noise cancellation, transparency mode, USB-C. Adaptive transparency, personalized spatial audio, sweat and water resistant for workouts."
+  },
+  {
+    "id": 10,
+    "name": "AirPods 3rd Gen",
+    "price": 19900,
+    "category": "Accessories",
+    "rating": 4.7,
+    "inStock": false,
+    "image": "/images/airpods-pro-3.jpg",
+    "description": "Spatial audio with adaptive EQ for rich sound. Up to 30 hours battery with case, improved microphones, fast pairing via H1 chip."
+  },
+  {
+    "id": 11,
+    "name": "Magic Keyboard",
+    "price": 9900,
+    "category": "Accessories",
+    "rating": 4.6,
+    "inStock": true,
+    "image": "/images/magickeyboard.jpg",
+    "description": "Wireless keyboard with comfortable typing and long battery life. Scissor mechanism for responsiveness, lightweight and rechargeable up to a month."
+  },
+  {
+    "id": 12,
+    "name": "Magic Mouse",
+    "price": 7500,
+    "category": "Accessories",
+    "rating": 4.4,
+    "inStock": true,
+    "image": "/images/magicmouse.jpg",
+    "description": "Multi-touch mouse with smooth performance and sleek design. Ambidextrous, gesture controls, precise laser tracking."
+  },
+  {
+    "id": 13,
+    "name": "Apple TV 4K",
+    "price": 14900,
+    "category": "Accessories",
+    "rating": 4.7,
+    "inStock": true,
+    "image": "/images/appletv.jpg",
+    "description": "4K HDR streaming box with A15 chip and Dolby Vision. Supports Apple Arcade, private listening, integrates with HomeKit smart home controls."
+  },
+  {
+    "id": 14,
+    "name": "HomePod Mini",
+    "price": 9900,
+    "category": "Accessories",
+    "rating": 4.8,
+    "inStock": false,
+    "image": "/images/homepot.jpg",
+    "description": "Smart speaker with 360-degree audio and Siri support. Intercom feature, multi-room sync, smart home hub capabilities."
+  }
+]
